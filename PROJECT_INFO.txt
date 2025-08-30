@@ -1,0 +1,46 @@
+Advanced Phishing URL Detection System
+======================================
+
+🔐 Complete Phishing Detection Application Package
+
+Package Details:
+- Created: 2025-08-30 04:57:53
+- Files: 6 
+- Version: 1.0.0
+- Python: 3.8+ required
+
+📦 Installation Instructions:
+1. Extract all files to a folder
+2. Install Python 3.8+ (if not installed)
+3. Open terminal/command prompt in extracted folder
+4. Run: pip install -r requirements.txt
+5. Run: python phishing_detector.py
+
+🚀 Quick Launch:
+- Windows: Double-click run_phishing_detector.bat
+- Linux/Mac: Run ./run_phishing_detector.sh
+
+🧪 Testing:
+Run: python test_phishing_detector.py
+
+📚 Documentation:
+See README.md for comprehensive guide
+
+🛡️ Features:
+✅ Machine Learning Detection (Random Forest)
+✅ Rule-based Security Analysis  
+✅ Modern GUI Interface (Tkinter)
+✅ SQLite Database History
+✅ CSV Export Functionality
+✅ 25+ URL Feature Analysis
+✅ Real-time Risk Scoring
+
+🎯 What You Can Do:
+- Scan URLs for phishing indicators
+- View detailed risk analysis
+- Export scan history
+- Learn about phishing detection
+
+Happy phishing detection! 🔐
+
+For support, see README.md or run the test suite.
